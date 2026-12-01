@@ -1,0 +1,8 @@
+{
+  "name": "soundflow",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "powershell.exe -NoProfile -File ./scripts/start-local.ps1"
+  }
+}

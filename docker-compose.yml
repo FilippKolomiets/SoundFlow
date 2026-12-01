@@ -1,0 +1,64 @@
+name: soundflow
+x-backend: &backend
+  build: ./backend
+  environment:
+    SF_DATABASE_URL: postgresql+asyncpg://soundflow:${POSTGRES_PASSWORD:-soundflow}@db:5432/soundflow
+    SF_ENVIRONMENT: ${SF_ENVIRONMENT:-development}
+    SF_SECRET: ${SF_SECRET:-}
+    SF_ORIGINS: '${SF_ORIGINS:-["http://localhost:8080","http://127.0.0.1:8080"]}'
+    SF_DEMO_CATALOG: ${SF_DEMO_CATALOG:-true}
+    SF_JAMENDO_CLIENT_ID: ${SF_JAMENDO_CLIENT_ID:-}
+    SF_JAMENDO_LICENSE_PATHS: '${SF_JAMENDO_LICENSE_PATHS:-[]}'
+    SF_JAMENDO_LIMIT: ${SF_JAMENDO_LIMIT:-300}
+  networks: [app, storage]
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: soundflow
+      POSTGRES_USER: soundflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-soundflow}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks: [storage]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U soundflow -d soundflow"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  migrate:
+    <<: *backend
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+  backend:
+    <<: *backend
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log", "--forwarded-allow-ips=*"]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 10
+    init: true
+    restart: unless-stopped
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:${SOUNDFLOW_PORT:-8080}:8080"
+    networks: [app]
+    depends_on:
+      backend:
+        condition: service_healthy
+    init: true
+    restart: unless-stopped
+volumes:
+  pgdata:
+networks:
+  app:
+  storage:
+    internal: true

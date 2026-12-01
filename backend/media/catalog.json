@@ -1,0 +1,403 @@
+[
+  {
+    "id": 1,
+    "title": "Арка на рассвете",
+    "duration": 24,
+    "artist": {
+      "id": 1,
+      "name": "Кайто Мори",
+      "image_url": "/src/assets/images/artist_portrait_kaito_1796146045335.jpg"
+    },
+    "album": {
+      "id": 1,
+      "title": "Бетонные Арки",
+      "artist": {
+        "id": 1,
+        "name": "Кайто Мори",
+        "image_url": "/src/assets/images/artist_portrait_kaito_1796146045335.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_nordic_echoes_1796146044263.jpg",
+      "release_date": "2026-03-18"
+    },
+    "cover": null,
+    "genres": [
+      "Эмбиент"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Тёплая пыль",
+    "duration": 24,
+    "artist": {
+      "id": 1,
+      "name": "Кайто Мори",
+      "image_url": "/src/assets/images/artist_portrait_kaito_1796146045335.jpg"
+    },
+    "album": {
+      "id": 1,
+      "title": "Бетонные Арки",
+      "artist": {
+        "id": 1,
+        "name": "Кайто Мори",
+        "image_url": "/src/assets/images/artist_portrait_kaito_1796146045335.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_nordic_echoes_1796146044263.jpg",
+      "release_date": "2026-03-18"
+    },
+    "cover": null,
+    "genres": [
+      "Эмбиент"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Резонанс свода",
+    "duration": 24,
+    "artist": {
+      "id": 1,
+      "name": "Кайто Мори",
+      "image_url": "/src/assets/images/artist_portrait_kaito_1796146045335.jpg"
+    },
+    "album": {
+      "id": 1,
+      "title": "Бетонные Арки",
+      "artist": {
+        "id": 1,
+        "name": "Кайто Мори",
+        "image_url": "/src/assets/images/artist_portrait_kaito_1796146045335.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_nordic_echoes_1796146044263.jpg",
+      "release_date": "2026-03-18"
+    },
+    "cover": null,
+    "genres": [
+      "Электроника"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Холодный прилив",
+    "duration": 24,
+    "artist": {
+      "id": 2,
+      "name": "Северный Свет",
+      "image_url": "/src/assets/images/cover_velvet_horizon_1796146045471.jpg"
+    },
+    "album": {
+      "id": 2,
+      "title": "Береговая Линия",
+      "artist": {
+        "id": 2,
+        "name": "Северный Свет",
+        "image_url": "/src/assets/images/cover_velvet_horizon_1796146045471.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_velvet_horizon_1796146045471.jpg",
+      "release_date": "2025-11-04"
+    },
+    "cover": null,
+    "genres": [
+      "Инди-фолк"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Песок и туман",
+    "duration": 24,
+    "artist": {
+      "id": 2,
+      "name": "Северный Свет",
+      "image_url": "/src/assets/images/cover_velvet_horizon_1796146045471.jpg"
+    },
+    "album": {
+      "id": 2,
+      "title": "Береговая Линия",
+      "artist": {
+        "id": 2,
+        "name": "Северный Свет",
+        "image_url": "/src/assets/images/cover_velvet_horizon_1796146045471.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_velvet_horizon_1796146045471.jpg",
+      "release_date": "2025-11-04"
+    },
+    "cover": null,
+    "genres": [
+      "Инди-фолк"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Далёкий маяк",
+    "duration": 24,
+    "artist": {
+      "id": 2,
+      "name": "Северный Свет",
+      "image_url": "/src/assets/images/cover_velvet_horizon_1796146045471.jpg"
+    },
+    "album": {
+      "id": 2,
+      "title": "Береговая Линия",
+      "artist": {
+        "id": 2,
+        "name": "Северный Свет",
+        "image_url": "/src/assets/images/cover_velvet_horizon_1796146045471.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_velvet_horizon_1796146045471.jpg",
+      "release_date": "2025-11-04"
+    },
+    "cover": null,
+    "genres": [
+      "Акустика"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Гончарный круг",
+    "duration": 24,
+    "artist": {
+      "id": 3,
+      "name": "Трио Глиняный Двор",
+      "image_url": "/src/assets/images/cover_midnight_kiln_1796146044673.jpg"
+    },
+    "album": {
+      "id": 3,
+      "title": "Ночной Обжиг",
+      "artist": {
+        "id": 3,
+        "name": "Трио Глиняный Двор",
+        "image_url": "/src/assets/images/cover_midnight_kiln_1796146044673.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_midnight_kiln_1796146044673.jpg",
+      "release_date": "2026-01-22"
+    },
+    "cover": null,
+    "genres": [
+      "Джаз"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Охра и сланец",
+    "duration": 24,
+    "artist": {
+      "id": 3,
+      "name": "Трио Глиняный Двор",
+      "image_url": "/src/assets/images/cover_midnight_kiln_1796146044673.jpg"
+    },
+    "album": {
+      "id": 3,
+      "title": "Ночной Обжиг",
+      "artist": {
+        "id": 3,
+        "name": "Трио Глиняный Двор",
+        "image_url": "/src/assets/images/cover_midnight_kiln_1796146044673.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_midnight_kiln_1796146044673.jpg",
+      "release_date": "2026-01-22"
+    },
+    "cover": null,
+    "genres": [
+      "Джаз"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Поздний этюд",
+    "duration": 24,
+    "artist": {
+      "id": 3,
+      "name": "Трио Глиняный Двор",
+      "image_url": "/src/assets/images/cover_midnight_kiln_1796146044673.jpg"
+    },
+    "album": {
+      "id": 3,
+      "title": "Ночной Обжиг",
+      "artist": {
+        "id": 3,
+        "name": "Трио Глиняный Двор",
+        "image_url": "/src/assets/images/cover_midnight_kiln_1796146044673.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_midnight_kiln_1796146044673.jpg",
+      "release_date": "2026-01-22"
+    },
+    "cover": null,
+    "genres": [
+      "Неоклассика"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Рифлёное стекло",
+    "duration": 24,
+    "artist": {
+      "id": 4,
+      "name": "Ботаника Стекла",
+      "image_url": "/src/assets/images/cover_glass_botany_1796146045174.jpg"
+    },
+    "album": {
+      "id": 4,
+      "title": "Преломление Утра",
+      "artist": {
+        "id": 4,
+        "name": "Ботаника Стекла",
+        "image_url": "/src/assets/images/cover_glass_botany_1796146045174.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_glass_botany_1796146045174.jpg",
+      "release_date": "2026-05-09"
+    },
+    "cover": null,
+    "genres": [
+      "Даунтемпо"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Тень папоротника",
+    "duration": 24,
+    "artist": {
+      "id": 4,
+      "name": "Ботаника Стекла",
+      "image_url": "/src/assets/images/cover_glass_botany_1796146045174.jpg"
+    },
+    "album": {
+      "id": 4,
+      "title": "Преломление Утра",
+      "artist": {
+        "id": 4,
+        "name": "Ботаника Стекла",
+        "image_url": "/src/assets/images/cover_glass_botany_1796146045174.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_glass_botany_1796146045174.jpg",
+      "release_date": "2026-05-09"
+    },
+    "cover": null,
+    "genres": [
+      "Даунтемпо"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Влажный воздух",
+    "duration": 24,
+    "artist": {
+      "id": 4,
+      "name": "Ботаника Стекла",
+      "image_url": "/src/assets/images/cover_glass_botany_1796146045174.jpg"
+    },
+    "album": {
+      "id": 4,
+      "title": "Преломление Утра",
+      "artist": {
+        "id": 4,
+        "name": "Ботаника Стекла",
+        "image_url": "/src/assets/images/cover_glass_botany_1796146045174.jpg"
+      },
+      "cover_url": "/src/assets/images/cover_glass_botany_1796146045174.jpg",
+      "release_date": "2026-05-09"
+    },
+    "cover": null,
+    "genres": [
+      "Электроника"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Пауза между нот",
+    "duration": 24,
+    "artist": {
+      "id": 5,
+      "name": "Элиас Линд",
+      "image_url": null
+    },
+    "album": {
+      "id": 5,
+      "title": "Тихие Интервалы",
+      "artist": {
+        "id": 5,
+        "name": "Элиас Линд",
+        "image_url": null
+      },
+      "cover_url": null,
+      "release_date": "2025-08-12"
+    },
+    "cover": null,
+    "genres": [
+      "Неоклассика"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Камертон",
+    "duration": 24,
+    "artist": {
+      "id": 5,
+      "name": "Элиас Линд",
+      "image_url": null
+    },
+    "album": {
+      "id": 5,
+      "title": "Тихие Интервалы",
+      "artist": {
+        "id": 5,
+        "name": "Элиас Линд",
+        "image_url": null
+      },
+      "cover_url": null,
+      "release_date": "2025-08-12"
+    },
+    "cover": null,
+    "genres": [
+      "Неоклассика"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Дневной винил",
+    "duration": 24,
+    "artist": {
+      "id": 1,
+      "name": "Кайто Мори",
+      "image_url": "/src/assets/images/artist_portrait_kaito_1796146045335.jpg"
+    },
+    "album": {
+      "id": 6,
+      "title": "Травертин и Свет",
+      "artist": {
+        "id": 1,
+        "name": "Кайто Мори",
+        "image_url": "/src/assets/images/artist_portrait_kaito_1796146045335.jpg"
+      },
+      "cover_url": "/src/assets/images/hero_curated_vinyl_1796146042677.jpg",
+      "release_date": "2026-09-01"
+    },
+    "cover": null,
+    "genres": [
+      "Электроника",
+      "Эмбиент"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Солнечный скос",
+    "duration": 28,
+    "artist": {
+      "id": 1,
+      "name": "Кайто Мори",
+      "image_url": "/src/assets/images/artist_portrait_kaito_1796146045335.jpg"
+    },
+    "album": {
+      "id": 6,
+      "title": "Травертин и Свет",
+      "artist": {
+        "id": 1,
+        "name": "Кайто Мори",
+        "image_url": "/src/assets/images/artist_portrait_kaito_1796146045335.jpg"
+      },
+      "cover_url": "/src/assets/images/hero_curated_vinyl_1796146042677.jpg",
+      "release_date": "2026-09-01"
+    },
+    "cover": null,
+    "genres": [
+      "Эмбиент"
+    ]
+  }
+]

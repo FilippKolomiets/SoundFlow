@@ -1,0 +1,6 @@
+{
+  "name": "SoundFlow",
+  "description": "SoundFlow — музыкальный стриминг-сервис с каталогом, поиском, очередью воспроизведения и плейлистами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
